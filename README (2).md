@@ -19,4 +19,4 @@ Try the input `100 100 0.07 0.2 1 c`.
 Constant volatility and rate, no dividends, exercise only at expiry.
 Real markets do not fully follow these.
 
-Built with AI assistance. I am still learning parts of this code.
+I am still learning parts of this code.
